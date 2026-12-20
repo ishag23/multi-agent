@@ -1,0 +1,11 @@
+{"t": 0.0, "agent": "planner", "kind": "llm_call", "turn": 0, "stop_reason": "end_turn", "model": "mock", "input_tokens": 216, "output_tokens": 51, "seconds": 0.0}
+{"t": 0.0, "agent": "orchestrator", "kind": "plan", "msg": "1 subtask(s), simple"}
+{"t": 0.001, "agent": "researcher-t1", "kind": "llm_call", "turn": 0, "stop_reason": "tool_use", "model": "mock", "input_tokens": 243, "output_tokens": 27, "seconds": 0.0}
+{"t": 0.001, "agent": "researcher-t1", "kind": "tool_call", "tool": "search_docs", "turn": 0}
+{"t": 0.001, "agent": "researcher-t1", "kind": "llm_call", "turn": 1, "stop_reason": "tool_use", "model": "mock", "input_tokens": 660, "output_tokens": 24, "seconds": 0.0}
+{"t": 0.001, "agent": "researcher-t1", "kind": "tool_call", "tool": "read_doc", "turn": 1}
+{"t": 0.001, "agent": "researcher-t1", "kind": "llm_call", "turn": 2, "stop_reason": "end_turn", "model": "mock", "input_tokens": 881, "output_tokens": 208, "seconds": 0.0}
+{"t": 0.002, "agent": "writer", "kind": "llm_call", "turn": 0, "stop_reason": "end_turn", "model": "mock", "input_tokens": 440, "output_tokens": 159, "seconds": 0.0}
+{"t": 0.002, "agent": "orchestrator", "kind": "revise", "msg": "round 1: 1 issue(s)"}
+{"t": 0.002, "agent": "writer", "kind": "llm_call", "turn": 0, "stop_reason": "end_turn", "model": "mock", "input_tokens": 624, "output_tokens": 184, "seconds": 0.0}
+{"t": 0.002, "agent": "critic", "kind": "llm_call", "turn": 0, "stop_reason": "end_turn", "model": "mock", "input_tokens": 608, "output_tokens": 8, "seconds": 0.0}

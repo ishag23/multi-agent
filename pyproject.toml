@@ -1,0 +1,16 @@
+[project]
+name = "multi-agent-research"
+version = "0.1.0"
+description = "Orchestrator-worker multi-agent research system with a critic loop"
+requires-python = ">=3.10"
+dependencies = ["anthropic>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["mas"]
